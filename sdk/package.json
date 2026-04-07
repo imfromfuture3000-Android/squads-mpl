@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@coral-xyz/anchor": "^0.26.0",
-    "@solana/web3.js": "^1.73.2",
-    "bn.js": "^5.2.1"
+    "@solana/web3.js": "^1.73.5",
+    "bn.js": "^5.2.3"
   },
   "devDependencies": {
     "@types/bn.js": "^5.1.0",
